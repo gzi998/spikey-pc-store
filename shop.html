@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Shop</h1>
+<input type="text" id="search" placeholder="Search...">
+<nav>
+<a href="index.html">Home</a>
+<a href="cart.html">Cart</a>
+</nav>
+</header>
+
+<div class="container">
+
+<div class="filters">
+<button onclick="filter('all')">All</button>
+<button onclick="filter('gpu')">GPU</button>
+<button onclick="filter('cpu')">CPU</button>
+<button onclick="filter('ram')">RAM</button>
+</div>
+
+<div id="products" class="grid"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
